@@ -1,0 +1,42 @@
+[
+ [
+  "Mennyi kedvezményt kapok diákként?",
+  "arazas.md"
+ ],
+ [
+  "Mit csináljak, ha 429-es hibát kapok?",
+  "kvota.md"
+ ],
+ [
+  "Véletlenül feltöltöttem a kulcsomat a GitHubra. Mi a teendő?",
+  "api_kulcs.md"
+ ],
+ [
+  "Meddig őrzik meg a beküldött szövegeimet?",
+  "adatvedelem.md"
+ ],
+ [
+  "Melyik modell gyorsabb?",
+  "modellek.md"
+ ],
+ [
+  "Hány órán belül válaszolnak, ha leállt a munkám?",
+  "ugyfelszolgalat.md"
+ ],
+ [
+  "Kapok pénzt vissza, ha sokat nem működött a szolgáltatás?",
+  "incidens.md"
+ ],
+ [
+  "Hányszor írhatom el a jelszavamat?",
+  "belepes.md"
+ ],
+ [
+  "Hol tárolják az adataimat?",
+  "adatvedelem.md"
+ ],
+ [
+  "Mikor kapom meg a havi számlát?",
+  "arazas.md"
+ ]
+]
